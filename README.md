@@ -1,81 +1,55 @@
-<!-- INTRODUCTION -->
+<h1 align="center">Hi 👋, I'm Zahriddin O'lmasov</h1>
 
-<h1 align="center">
-  Hi 👋, I'm Zahriddin O'lmasov
-</h1>
-
-<h3 align="center">
-  Junior Frontend Developer | React.js Developer | AI
-</h3>
+<h3 align="center">Junior Frontend Developer | React.js | AI Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Building+Modern+Web+Applications;React.js+%7C+JavaScript+Developer;Turning+Ideas+Into+Interactive+Experiences;Always+Learning.+Always+Building." />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=zahriddinus&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Building+Modern+Web+Applications;React.js+%7C+JavaScript+Developer;Always+Learning+and+Growing" />
 </p>
 
 ---
 
-## 👨‍💻 About Me
+### 👨‍💻 About Me
 
-I'm a Junior Frontend Developer passionate about building modern, responsive, and user-friendly web applications.
-
-- ⚛️ Focused on **React.js and JavaScript**.
-- 🗄️ Exploring backend services and database integration with Supabase.
-- 📚 Currently deepening my React knowledge and AI.
-- 🚀 Interested in clean code, reusable components, and modern web development practices.
-- 🎯 Goal: Become a professional React Developer and contribute to international projects.
+- ⚛️ Focused on React.js and JavaScript.
+- 🎨 Building responsive and user-friendly interfaces.
+- 🗄️ Working with REST APIs and Supabase.
+- 🤖 Interested in Artificial Intelligence.
+- 🚀 Continuously learning and improving my skills.
 
 ---
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
 
-### Frontend Development
+**Frontend**
 
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=html,css,sass,bootstrap,js,react,vite" />
 </p>
 
-### Backend & Database
+**Backend & Tools**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=supabase" />
-</p>
-
-### Development Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman" />
+<p>
+  <img src="https://skillicons.dev/icons?i=supabase,git,github,vscode,figma,postman" />
 </p>
 
 ---
 
-## 📊 GitHub Analytics
+### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=zahriddinus&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zahriddinus&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=zahriddinus&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=zahriddinus&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zahriddinus&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-## 🎯 Currently Working On
+### 🎯 Currently Learning
 
-- Improving React.js fundamentals.
-- Building reusable and maintainable components.
-- Understanding advanced JavaScript and TypeScript concepts.
-- Learning modern frontend development practices.
-- Preparing to dive into AI.
+React.js • TypeScript • AI • Modern Frontend Development
 
 ---
 
-## 🤝 Let's Connect
+### 🤝 Connect With Me
 
 <p align="center">
   <a href="https://github.com/zahriddinus">
@@ -86,12 +60,6 @@ I'm a Junior Frontend Developer passionate about building modern, responsive, an
   </a>
 </p>
 
----
-
-<h3 align="center">
-  💡 "Great things are built one component at a time."
-</h3>
-
 <p align="center">
-  Thanks for visiting my profile! 🚀
+  <i>Building. Learning. Improving. 🚀</i>
 </p>
