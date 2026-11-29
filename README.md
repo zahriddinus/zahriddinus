@@ -23,7 +23,7 @@
 ## 🛠️ Languages and Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,sass,bootstrap,tailwind,js,react,vite,supabase,git,github,vscode,postman,figma,photoshop" />
+  <img src="https://skillicons.dev/icons?i=html,css,sass,bootstrap,tailwind,js,ts,react,vite,supabase,git,github,vscode,postman,figma,photoshop" />
 </p>
 
 ---
