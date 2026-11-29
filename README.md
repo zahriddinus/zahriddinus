@@ -5,7 +5,7 @@
 </h1>
 
 <h3 align="center">
-  Junior Frontend Developer | React.js Developer
+  Junior Frontend Developer | React.js Developer | AI
 </h3>
 
 <p align="center">
@@ -23,11 +23,8 @@
 I'm a Junior Frontend Developer passionate about building modern, responsive, and user-friendly web applications.
 
 - ⚛️ Focused on **React.js and JavaScript**.
-- 💻 Experienced in building responsive interfaces using HTML, CSS, and SCSS.
-- 🔌 Working with REST APIs and external data sources.
 - 🗄️ Exploring backend services and database integration with Supabase.
-- 🎨 Turning Figma designs into functional and responsive interfaces.
-- 📚 Currently deepening my React knowledge and preparing to learn TypeScript.
+- 📚 Currently deepening my React knowledge and AI.
 - 🚀 Interested in clean code, reusable components, and modern web development practices.
 - 🎯 Goal: Become a professional React Developer and contribute to international projects.
 
