@@ -52,20 +52,6 @@ I'm a Junior Frontend Developer passionate about building modern, responsive, an
 
 ---
 
-## 🚀 Featured Projects
-
-### 📅 Duty Schedule Management System
-A management application for organizing users and automated duty schedules.
-
-- User and admin management.
-- Automated duty scheduling.
-- Database integration.
-- Telegram bot notifications.
-
-**Technologies:** React.js, Supabase, Telegram Bot API.
-
----
-
 ## 📊 GitHub Analytics
 
 <p align="center">
@@ -83,9 +69,9 @@ A management application for organizing users and automated duty schedules.
 
 - Improving React.js fundamentals.
 - Building reusable and maintainable components.
-- Understanding advanced JavaScript concepts.
+- Understanding advanced JavaScript and TypeScript concepts.
 - Learning modern frontend development practices.
-- Preparing to dive into TypeScript.
+- Preparing to dive into AI.
 
 ---
 
