@@ -20,18 +20,10 @@
 
 ---
 
-### 🛠️ Tech Stack
+## 🛠️ Languages and Tools
 
-**Frontend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,sass,bootstrap,js,react,vite" />
-</p>
-
-**Backend & Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=supabase,git,github,vscode,figma,postman" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,sass,bootstrap,tailwind,js,react,vite,supabase,git,github,linux,vscode,postman,figma,photoshop,python,django,flask,mysql,postgresql" />
 </p>
 
 ---
