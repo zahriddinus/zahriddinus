@@ -9,7 +9,6 @@
 ### 👨‍💻 About Me
 
 - ⚛️ Junior Frontend Developer passionate about React.js and JavaScript.
-- 🎨 Building modern, responsive web applications.
 - 🔌 Working with REST APIs, Supabase, and AI technologies.
 - ♟️ Always learning and improving. Chess enthusiast.
 
