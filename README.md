@@ -2,10 +2,6 @@
 
 <h3 align="center">Junior Frontend Developer | React.js | AI Enthusiast</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=61DAFB&center=true&vCenter=true&width=750&lines=React.js+%7C+JavaScript+Developer+%7C+AI+Enthusiast" />
-</p>
-
 ---
 
 ### 👨‍💻 About Me
