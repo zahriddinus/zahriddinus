@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Zahriddin O'lmasov</h1>
+<h1 align="center">Hey there 👋, Shubham this side!</h1>
 
 <h3 align="center">Junior Frontend Developer | React.js | AI Enthusiast</h3>
 
@@ -17,7 +17,7 @@
 
 ---
 
-## 🛠️ Languages and Tools
+### 🛠️ Languages and Tools
 
 <p align="left">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
