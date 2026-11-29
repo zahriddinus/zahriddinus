@@ -54,26 +54,6 @@ I'm a Junior Frontend Developer passionate about building modern, responsive, an
 
 ## 🚀 Featured Projects
 
-### 🌤️ Weather Application
-A weather application providing real-time weather information and forecasts.
-
-- City search functionality.
-- Current weather conditions.
-- Daily and hourly forecasts.
-- Interactive temperature charts.
-
-**Technologies:** JavaScript, Open-Meteo API, ApexCharts.
-
-### 🌍 Country Explorer
-A web application for exploring countries around the world.
-
-- Search countries by name.
-- Filter countries by region.
-- Country details and border information.
-- Dark mode and multilingual support.
-
-**Technologies:** React.js, REST Countries API, Axios, Supabase, i18next.
-
 ### 📅 Duty Schedule Management System
 A management application for organizing users and automated duty schedules.
 
