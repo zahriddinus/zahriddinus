@@ -10,11 +10,13 @@
 
 ### 👨‍💻 About Me
 
-- ⚛️ Focused on React.js and JavaScript.
+- ⚛️ Focused on React.js, JavaScript and AI.
 - 🎨 Building responsive and user-friendly interfaces.
 - 🗄️ Working with REST APIs and Supabase.
 - 🤖 Interested in Artificial Intelligence.
-- 🚀 Continuously learning and improving my skills.
+- 📚 Always learning, building, and improving.
+- 🎯 Goal: Become a skilled React Developer and work internationally.
+- ⚡️ Fun fact: I like playing chess.
 
 ---
 
