@@ -51,11 +51,16 @@ React.js • TypeScript • AI • Modern Frontend Development
 
 ### 🤝 Connect With Me
 
+### 🤝 Connect With Me
+
 <p align="center">
-  <a href="https://github.com/zahriddinus">
+  <a href="https://github.com/zahriddinus" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://libwu.netlify.app">
+  <a href="https://www.linkedin.com/in/zahriddin-ulmasov-b49a21403/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://libwu.netlify.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
   </a>
 </p>
