@@ -15,7 +15,7 @@ Frontend developer from Tashkent 🇺🇿 · I build web apps with <b>React, Typ
 | Project | What it does | Stack |
 |---|---|---|
 | 🏠 [**Control Your Flat**](https://github.com/zahriddinus/control-your-flat) | Web app for flatmates to share household duties: create a flat, invite flatmates by link, track who is on duty | JavaScript · Supabase |
-| 📚 [**Dictionary Card**](https://github.com/zahriddinus/dictionary-card) | Learn new words through a card game | TypeScript |
+| 🔔 [**Tezkorelchi**](https://github.com/zahriddinus/tezkorelchi) | Telegram reminder bot: add tasks by text or voice, share them, and assign tasks in groups | Python · Telegram Bot API |
 | 🛒 [**Online Store**](https://github.com/zahriddinus/Online-store) | Store for buying and selling products | React |
 | 🌍 [**Countries**](https://github.com/zahriddinus/countries) | Browse countries using the REST Countries API | React · REST API |
 | 🌤️ [**Weather**](https://github.com/zahriddinus/weather) | Check today's weather for any city | JavaScript · API |
